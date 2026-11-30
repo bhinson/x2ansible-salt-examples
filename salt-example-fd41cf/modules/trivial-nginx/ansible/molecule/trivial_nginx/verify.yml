@@ -1,0 +1,8 @@
+---
+# No pre-flight checks were defined in the migration plan.
+# Verification playbook is minimal until explicit checks are specified.
+
+- name: Verify trivial_nginx
+  hosts: all
+  gather_facts: false
+  tasks: []

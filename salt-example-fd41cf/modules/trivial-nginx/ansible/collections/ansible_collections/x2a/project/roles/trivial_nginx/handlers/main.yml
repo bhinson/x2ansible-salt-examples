@@ -1,5 +1,3 @@
 ---
-- name: Restart nginx
-  ansible.builtin.service:
-    name: nginx
-    state: restarted
+# Handlers for x2a.project.trivial_nginx
+# This role performs basic package installation with no service management

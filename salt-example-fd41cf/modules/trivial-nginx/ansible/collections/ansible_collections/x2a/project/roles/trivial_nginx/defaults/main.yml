@@ -1,2 +1,3 @@
 ---
-# trivial_nginx role default variables
+# trivial_nginx role defaults
+# This role performs a basic nginx package installation with no additional configuration

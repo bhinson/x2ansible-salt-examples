@@ -1,6 +1,8 @@
 ---
-- name: Run trivial_nginx role
+- name: Run migrated role trivial_nginx
   hosts: all
-  become: true
-  roles:
-    - x2a.project.trivial_nginx
+  gather_facts: true
+  tasks:
+    - name: Apply trivial_nginx role
+      ansible.builtin.include_role:
+        name: x2a.project.trivial_nginx

@@ -1,6 +1,7 @@
 ---
 argument_specs:
   main:
-    short_description: Install nginx web server
+    short_description: Install nginx package
     description:
-      - Installs the nginx package using the system package manager.
+      - Installs the nginx web server package using the system package manager.
+      - This is a minimal role with no configuration or service management.
