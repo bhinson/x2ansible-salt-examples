@@ -1,0 +1,6 @@
+---
+- name: Run trivial_nginx role
+  hosts: all
+  become: true
+  roles:
+    - x2a.project.trivial_nginx
