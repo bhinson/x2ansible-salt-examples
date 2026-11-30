@@ -1,0 +1,85 @@
+{
+  "module_name": "trivial_nginx",
+  "items": [
+    {
+      "category": "structure",
+      "source_path": "N/A",
+      "target_path": "ansible/roles/trivial_nginx/meta/main.yml",
+      "status": "complete",
+      "description": "Role metadata",
+      "notes": "Created standard meta/main.yml"
+    },
+    {
+      "category": "structure",
+      "source_path": "N/A",
+      "target_path": "ansible/roles/trivial_nginx/handlers/main.yml",
+      "status": "complete",
+      "description": "Role handlers (may be empty for this simple role)",
+      "notes": ""
+    },
+    {
+      "category": "structure",
+      "source_path": "N/A",
+      "target_path": "ansible/roles/trivial_nginx/defaults/main.yml",
+      "status": "complete",
+      "description": "Role default variables",
+      "notes": ""
+    },
+    {
+      "category": "structure",
+      "source_path": "N/A",
+      "target_path": "ansible/roles/trivial_nginx/meta/argument_specs.yml",
+      "status": "complete",
+      "description": "Role argument specs for fail-fast parameter validation (generate after defaults/main.yml)",
+      "notes": ""
+    },
+    {
+      "category": "recipes",
+      "source_path": "trivial/salt/nginx.sls",
+      "target_path": "ansible/roles/trivial_nginx/tasks/main.yml",
+      "status": "complete",
+      "description": "Main task file - convert nginx package installation from Salt pkg.installed to ansible.builtin.package",
+      "notes": ""
+    },
+    {
+      "category": "molecule",
+      "source_path": "N/A",
+      "target_path": "ansible/roles/trivial_nginx/molecule/default/molecule.yml",
+      "status": "complete",
+      "description": "Molecule scenario configuration - delegated driver for AAP testing",
+      "notes": "Created by MoleculeAgent (deterministic scaffold)"
+    },
+    {
+      "category": "molecule",
+      "source_path": "N/A",
+      "target_path": "ansible/roles/trivial_nginx/molecule/default/converge.yml",
+      "status": "complete",
+      "description": "Molecule converge playbook - runs the role via include_role",
+      "notes": "Generated converge.yml that includes trivial_nginx role via ansible.builtin.include_role"
+    },
+    {
+      "category": "molecule",
+      "source_path": "N/A",
+      "target_path": "ansible/roles/trivial_nginx/molecule/default/verify.yml",
+      "status": "complete",
+      "description": "Molecule verification - check nginx package is installed",
+      "notes": "Generated verify.yml to check nginx package installation using package_facts and assert"
+    },
+    {
+      "category": "molecule",
+      "source_path": "N/A",
+      "target_path": "ansible/roles/trivial_nginx/molecule/default/create.yml",
+      "status": "complete",
+      "description": "Molecule create playbook - no-op for delegated driver",
+      "notes": "Created by MoleculeAgent (deterministic scaffold)"
+    },
+    {
+      "category": "molecule",
+      "source_path": "N/A",
+      "target_path": "ansible/roles/trivial_nginx/molecule/default/destroy.yml",
+      "status": "complete",
+      "description": "Molecule destroy playbook - no-op for delegated driver",
+      "notes": "Created by MoleculeAgent (deterministic scaffold)"
+    }
+  ]
+}

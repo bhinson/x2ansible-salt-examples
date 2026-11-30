@@ -1,0 +1,6 @@
+---
+# defaults file for trivial_nginx
+# Package name for nginx
+trivial_nginx_package_name: nginx
+# Package state
+trivial_nginx_package_state: present

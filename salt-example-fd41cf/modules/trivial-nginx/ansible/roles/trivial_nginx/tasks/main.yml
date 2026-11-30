@@ -1,0 +1,7 @@
+---
+# tasks file for trivial_nginx
+
+- name: Install nginx package
+  ansible.builtin.package:
+    name: "{{ trivial_nginx_package_name }}"
+    state: "{{ trivial_nginx_package_state }}"
