@@ -1,0 +1,18 @@
+---
+- name: Run Molecule tests for trivial_nginx
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+    - name: Run molecule test
+      ansible.builtin.command:
+        cmd: molecule test -s default
+        chdir: "{{ playbook_dir }}/roles/trivial_nginx"
+      environment:
+        ANSIBLE_FORCE_COLOR: "true"
+      register: molecule_result
+
+    - name: Display molecule output
+      ansible.builtin.debug:
+        var: molecule_result.stdout_lines

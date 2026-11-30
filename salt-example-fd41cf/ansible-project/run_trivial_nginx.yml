@@ -1,0 +1,7 @@
+---
+- name: Run trivial_nginx
+  hosts: all
+
+
+  roles:
+    - trivial_nginx
