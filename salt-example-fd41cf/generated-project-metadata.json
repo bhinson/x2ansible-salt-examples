@@ -1,0 +1,20 @@
+[
+  {
+    "name": "trivial-nginx",
+    "path": "trivial/salt",
+    "description": "Basic nginx package installation demonstrating the simplest possible Salt state using pkg.installed.",
+    "technology": "Salt"
+  },
+  {
+    "name": "medium-webserver",
+    "path": "medium/salt",
+    "description": "Nginx web server deployment with configuration management, service control, and pillar-driven templating.",
+    "technology": "Salt"
+  },
+  {
+    "name": "complex-application-stack",
+    "path": "complex/salt",
+    "description": "Full Python Django application stack with PostgreSQL 14 database backend, user/group management, Python virtual environment, systemd service, and multi-state orchestration.",
+    "technology": "Salt"
+  }
+]
